@@ -62,6 +62,16 @@ The dashboard consolidates the project's comparative findings across search effi
 Its panels distinguish between cross-puzzle benchmark instances, generation experiments and representative reasoning traces, providing multiple perspectives on algorithmic performance rather than relying on a single efficiency metric.
 
 ---
+## Research Dashboard
+
+<div align="center">
+
+<img src="outputs/figures/inside the algorithm app example.png" alt="Inside the Algorithm Sample App Interface" width="100%">
+
+*Sample App Interface - Territory*
+
+</div>
+---
 
 ## Puzzle Families
 
