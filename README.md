@@ -62,7 +62,7 @@ The dashboard consolidates the project's comparative findings across search effi
 Its panels distinguish between cross-puzzle benchmark instances, generation experiments and representative reasoning traces, providing multiple perspectives on algorithmic performance rather than relying on a single efficiency metric.
 
 ---
-## Research Dashboard
+## App Interface
 
 <div align="center">
 
@@ -71,6 +71,7 @@ Its panels distinguish between cross-puzzle benchmark instances, generation expe
 *Sample App Interface - Territory*
 
 </div>
+
 ---
 
 ## Puzzle Families
