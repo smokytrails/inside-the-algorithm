@@ -66,7 +66,7 @@ Its panels distinguish between cross-puzzle benchmark instances, generation expe
 
 <div align="center">
 
-<img src="outputs/figures/inside the algorithm app example.png" alt="Inside the Algorithm Sample App Interface" width="100%">
+<img src="outputs/figures/inside the algorithm app example.svg" alt="Inside the Algorithm Sample App Interface" width="100%">
 
 *Sample App Interface - Territory*
 
